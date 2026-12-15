@@ -1,0 +1,5 @@
+/titles.txt
+/missing.txt
+/.playwright-browsers/
+/.venv/
+__pycache__
